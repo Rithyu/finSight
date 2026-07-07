@@ -1,0 +1,4 @@
+[
+  "tests/test_data_collection.py::test_fetch_ticker_history_empty_response",
+  "tests/test_data_collection.py::test_fetch_ticker_history_shapes_columns"
+]

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m src.data_collection.run_collection)",
+      "Bash(pip install *)",
+      "Bash(python -m pytest tests/ -v)"
+    ]
+  }
+}
